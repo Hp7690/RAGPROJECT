@@ -23,3 +23,9 @@ Without an API key the app still works and shows the retrieved passages.
 
 ## Future improvements
 Hybrid search, reranking, conversation memory, evaluation metrics.
+
+## Author
+Name: NAAM
+Course: COURSE
+Date: DATE
+
