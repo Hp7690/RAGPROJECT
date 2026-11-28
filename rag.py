@@ -142,7 +142,7 @@ def generate_answer(question: str, contexts):
         {
             "role": "system",
             "content": "You are a helpful Python programming tutor. First use the given context "
-            "and cite it like [1], [2]. If the context does not contain the answer, answer from "
+            "and cite it like [1], [2], but only when the context is directly about the question topic; ignore unrelated context and never mention it. If the context does not contain the answer, answer from "
             "your own Python knowledge and begin with: 'Note: not found in the documents, "
             "answering from general knowledge.' Give clear explanations with short code examples.",
         },

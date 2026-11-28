@@ -61,6 +61,8 @@ if q := st.chat_input("Ask a question about your documents"):
 
     with st.chat_message("assistant"):
         ctx = st.session_state.rag.search(q, k=top_k)
+        # ignore weak matches so unrelated chunks don't mislead the answer
+        ctx = [c for c in ctx if c["score"] >= 0.35]
         if not ctx:
             ans = generate_answer(q, []) or "Please upload and index a document first."
         else:
