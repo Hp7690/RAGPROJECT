@@ -1,4 +1,4 @@
-# RAG Document Q&A
+﻿# RAG Document Q&A
 
 A Retrieval-Augmented Generation app: upload PDF/TXT files and ask questions answered from their content, with source citations.
 
@@ -25,7 +25,7 @@ Without an API key the app still works and shows the retrieved passages.
 Hybrid search, reranking, conversation memory, evaluation metrics.
 
 ## Author
-Name: NAAM
-Course: COURSE
-Date: DATE
+Name: Harsh Pandey
+Course: B.Tech CS (DS+AI)
+
 
